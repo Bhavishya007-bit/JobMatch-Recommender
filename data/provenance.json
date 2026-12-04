@@ -2,8 +2,8 @@
   "source": "ConorsCode/open-jobs-data",
   "sourceRepository": "https://github.com/ConorsCode/open-jobs-data",
   "sourceFile": "data/new-jobs.json",
-  "refreshedAt": "2026-12-03T02:44:04.954767+00:00",
-  "validJobs": 1081,
-  "distinctCompanies": 174,
+  "refreshedAt": "2026-12-04T04:36:29.050163+00:00",
+  "validJobs": 969,
+  "distinctCompanies": 153,
   "note": "Real incremental employer ATS postings, not all active jobs. Apply links can expire."
 }
